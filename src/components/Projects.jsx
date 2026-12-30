@@ -35,15 +35,15 @@ const DASHBOARD_PROJECTS = [
     imageAlt: 'HR Analytics Power BI dashboard showing headcount, salary, attrition, and workforce composition',
   },
   {
-    title: 'Superstore Analytics Dashboard – Power BI',
+    title: 'Saudi Consumer Spending Dashboard – Power BI',
     description:
-      'Created an interactive sales dashboard to analyze sales, profit, returned orders, product performance, regional trends, and customer segments through clear and structured visual analysis.',
+      'Built an interactive dashboard on 270 weeks of Saudi Central Bank (SAMA) point of sale data, covering SAR 2.94 trillion across 17 sectors and 10 cities. It uses a star schema, DAX measures, and custom HTML/CSS cards, and shows Makkah as the fastest-growing city, up 74% from 2021 to 2024.',
     linkLabel: 'View Live Dashboard',
-    arabicTitle: 'لوحة تحليلات Superstore - Power BI',
-    arabicDescription: 'إنشاء لوحة مبيعات تفاعلية لتحليل المبيعات والأرباح والطلبات المرتجعة وأداء المنتجات والاتجاهات الإقليمية وشرائح العملاء عبر عرض بصري منظم.',
-    href: 'https://app.powerbi.com/groups/me/reports/deeef0a2-bc5e-49bb-b255-bbb5b539d18b/2ce97006b64009ad193d?experience=power-bi',
-    image: '/superstore-dashboard.png.png',
-    imageAlt: 'Superstore Power BI dashboard showing sales trend, sales by region, and customer segments',
+    arabicTitle: 'لوحة إنفاق المستهلك في السعودية - Power BI',
+    arabicDescription: 'لوحة تفاعلية تحلل 270 أسبوعًا من بيانات نقاط البيع الصادرة عن البنك المركزي السعودي (ساما)، بإجمالي 2.94 تريليون ريال في 17 قطاعًا و10 مدن. بُنيت بنموذج Star Schema ومقاييس DAX وبطاقات مخصصة بـ HTML وCSS، وتُظهر أن مكة المكرمة الأعلى نموًا بنسبة 74% بين 2021 و2024.',
+    href: 'https://app.powerbi.com/groups/me/reports/b74d74d8-2b48-4935-8187-b99511e65e4e?ctid=e8d06063-6b61-4bc7-b8c6-a6f6532c4757&pbi_source=linkShare&bookmarkGuid=17deb060-1911-41e0-9f80-a767c50ba0f5',
+    image: '/saudi-spending-dashboard.png',
+    imageAlt: 'Saudi Consumer Spending Power BI dashboard showing weekly sales, sector shares, and city growth',
     reverse: true,
   },
 ]
