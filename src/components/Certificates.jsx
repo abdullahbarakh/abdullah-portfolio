@@ -1,8 +1,12 @@
-
 import { CertificateIcon } from './Icons'
 import { useLanguage } from '../language'
 
 const CERTIFICATES = [
+  {
+    title: 'Certified Data Management Professional (CDMP)',
+    issuer: 'DAMA International',
+    arabicTitle: 'محترف معتمد في إدارة البيانات (CDMP)',
+  },
   {
     title: 'Programming for Data Science with Python Nanodegree',
     issuer: 'Udacity',
@@ -32,7 +36,7 @@ export default function Certificates() {
           <h2 className="section-title">{t.certificates.title}</h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {CERTIFICATES.map((cert) => (
             <div key={cert.title} className="card p-8 flex flex-col items-start">
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/10 text-accent">
